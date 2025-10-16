@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analysis Results</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        min-height: 100vh;
+        color: #333;
+      }
+      .container {
+        background: #fff;
+        padding: 20px 30px;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        max-width: 800px;
+        width: 100%;
+      }
+      h1 {
+        text-align: center;
+        color: #2c3e50;
+        margin-bottom: 20px;
+      }
+      h2 {
+        color: #3498db;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 5px;
+        margin-bottom: 15px;
+      }
+      p {
+        line-height: 1.6;
+        text-align: justify;
+        background: #f4f4f9;
+        padding: 10px;
+        border-left: 4px solid #3498db;
+        border-radius: 4px;
+      }
+      ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+      }
+      li {
+        background: #f4f4f9;
+        margin: 10px 0;
+        padding: 10px;
+        border-left: 4px solid #3498db;
+        border-radius: 4px;
+      }
+      footer {
+        text-align: center;
+        margin-top: 20px;
+        font-size: 14px;
+        color: #666;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Analysis Results</h1>
+      <h2>Summary</h2>
+      <p>{{ summary }}</p>
+      <h2>Similar Cases</h2>
+      <ul>
+        {% for case in cases %}
+        <li>{{ case }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <footer>&copy; {{ current_year }} Legal Lens. All rights reserved.</footer>
+  </body>
+</html>
